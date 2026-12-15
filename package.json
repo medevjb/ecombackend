@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node init && vp build",
-    "build:ssr": "node init && vp build && vp build --ssr",
-    "dev": "node init && vp dev",
+    "build": "vp build",
+    "build:ssr": "vp build && vp build --ssr",
+    "dev": "vp dev",
     "check": "vp check",
     "check:fix": "vp check --fix",
     "types:check": "tsc --noEmit"
